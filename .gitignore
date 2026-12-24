@@ -1,0 +1,6 @@
+# Donnees Yahoo Finance : telechargees au premier lancement, non redistribuables
+data/
+
+__pycache__/
+.venv/
+.env
