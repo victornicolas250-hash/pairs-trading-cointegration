@@ -1,5 +1,8 @@
 # Does cointegration pairs trading work on US large caps?
 
+[![tests](../../actions/workflows/tests.yml/badge.svg)](../../actions/workflows/tests.yml)
+![Python 3.12](https://img.shields.io/badge/python-3.12-blue)
+
 A 20-year walk-forward study of 497 same-sector stock pairs, with placebo tests.
 
 **Short answer: no.** After costs, the result cannot be told apart from zero. The reason is visible in the data: a pair that was cointegrated over the last two years is hardly more likely than any other pair to be cointegrated over the next two.
